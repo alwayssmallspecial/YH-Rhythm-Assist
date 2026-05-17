@@ -1,0 +1,10 @@
+venv/
+dist/
+build/
+__pycache__/
+*.spec
+*.pyc
+*.pyo
+*.log
+.vscode/
+.idea/
